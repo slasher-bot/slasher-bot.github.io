@@ -1,0 +1,2066 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="robots" content="index, follow" />
+  <link rel="icon shortcut" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" id="favicon-svg" />
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+<link fetchpriority="low" href="/site.webmanifest" rel="manifest" />
+<title>Help – Slasher</title>
+  <meta name="description" content="Usage: /&lt;command&gt; [&lt;subcommand&gt;] [&lt;arguments&gt;]
+A command typed with no subcommand asks which one is meant, except where a bare command has its own meaning, shown below. A bare /slasher offers topics to learn about. /commands prints the command domain table, one line for each command domain, and /; is an alias of /commands. /shortcuts prints the shortcuts table, and /sc and /: are aliases of /shortcuts. /slasher help prints this help, and /help is an alias of /slasher help." /><link rel="canonical" href="https://slasher.bot/docs/" itemprop="url" />
+
+<meta property="og:title" content="Help">
+<meta
+  property="og:description"
+  content="
+    
+      
+    
+  ">
+<meta
+  property="og:type"
+  content="
+    website
+  ">
+<meta property="og:url" content="https://slasher.bot/docs/">
+
+
+  <meta itemprop="name" content="Help">
+  <meta itemprop="description" content="Usage: /&lt;command&gt; [&lt;subcommand&gt;] [&lt;arguments&gt;]
+A command typed with no subcommand asks which one is meant, except where a bare command has its own meaning, shown below. A bare /slasher offers topics to learn about. /commands prints the command domain table, one line for each command domain, and /; is an alias of /commands. /shortcuts prints the shortcuts table, and /sc and /: are aliases of /shortcuts. /slasher help prints this help, and /help is an alias of /slasher help.">
+  <meta itemprop="dateModified" content="2026-12-06T20:17:08-08:00">
+  <meta itemprop="wordCount" content="3626">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Help">
+  <meta name="twitter:description" content="Usage: /&lt;command&gt; [&lt;subcommand&gt;] [&lt;arguments&gt;]
+A command typed with no subcommand asks which one is meant, except where a bare command has its own meaning, shown below. A bare /slasher offers topics to learn about. /commands prints the command domain table, one line for each command domain, and /; is an alias of /commands. /shortcuts prints the shortcuts table, and /sc and /: are aliases of /shortcuts. /slasher help prints this help, and /help is an alias of /slasher help.">
+
+    <link rel="preload" href="/css/compiled/main.min.499636f59854c2ab4e81e0be798533242c36b6871830f2f6f69697c4567c8c53.css" as="style" integrity="sha256-SZY29ZhUwqtOgeC&#43;eYUzJCw2tocYMPL29paXxFZ8jFM=" />
+    <link href="/css/compiled/main.min.499636f59854c2ab4e81e0be798533242c36b6871830f2f6f69697c4567c8c53.css" rel="stylesheet" integrity="sha256-SZY29ZhUwqtOgeC&#43;eYUzJCw2tocYMPL29paXxFZ8jFM=" />
+
+  
+
+
+
+
+
+
+<script src="/js/main-head.min.bbb353731723c08eaf67b231610392e3665384806ddb6bee51d4a965494c762e.js" integrity="sha256-u7NTcxcjwI6vZ7IxYQOS42ZThIBt22vuUdSpZUlMdi4="></script>
+
+  
+  
+  </head>
+<body>
+    <a href="#content" class="hx:sr-only hx:focus-visible:not-sr-only hx:focus-visible:fixed hx:focus-visible:z-50 hx:focus-visible:top-2 hx:focus-visible:left-2 hx:focus-visible:bg-primary-500 hx:focus-visible:text-white hx:focus-visible:px-4 hx:focus-visible:py-2 hx:focus-visible:rounded-md hx:focus-visible:text-sm hx:focus-visible:font-medium">Skip to content</a><div class="hextra-nav-container hx:sticky hx:top-0 hx:z-20 hx:w-full hx:bg-transparent hx:print:hidden">
+  <div
+    class="hextra-nav-container-blur hx:pointer-events-none hx:absolute hx:z-[-1] hx:h-full hx:w-full hx:bg-white hx:dark:bg-dark hx:shadow-[0_2px_4px_rgba(0,0,0,.02),0_1px_0_rgba(0,0,0,.06)] hx:contrast-more:shadow-[0_0_0_1px_#000] hx:dark:shadow-[0_-1px_0_rgba(255,255,255,.1)_inset] hx:contrast-more:dark:shadow-[0_0_0_1px_#fff]"
+  ></div>
+
+  <nav class="hextra-max-navbar-width hx:mx-auto hx:flex hx:items-center hx:justify-end hx:gap-1 hx:md:gap-2 hx:h-[var(--hextra-navbar-height)] hx:px-6">
+    <a class="hx:flex hx:items-center hx:hover:opacity-75 hx:ltr:mr-auto hx:rtl:ml-auto" href="/">
+    <span class="hx:mr-2 hx:font-extrabold hx:inline hx:select-none">Slasher</span>
+</a>
+<a
+  title=""
+  href="/"
+  
+  class="hx:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:-ml-2 hx:hidden hx:whitespace-nowrap hx:p-2 hx:md:inline-flex hx:items-center hx:gap-1 hx:text-gray-600 hx:hover:text-gray-800 hx:dark:text-gray-400 hx:dark:hover:text-gray-200"
+><span class="hx:text-center">Home</span>
+</a><a
+  title=""
+  href="/docs"
+  
+  class="hx:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:-ml-2 hx:hidden hx:whitespace-nowrap hx:p-2 hx:md:inline-flex hx:items-center hx:gap-1 hx:font-medium"
+><span class="hx:text-center">Help</span>
+</a><button
+    type="button"
+    class="hextra-search-trigger"
+    data-search-open
+    aria-haspopup="dialog"
+    aria-controls="hextra-search-dialog"
+    aria-label="Search..."
+  ><svg class="hextra-search-trigger-icon" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><span class="hextra-search-trigger-label">Search...</span>
+    <kbd class="hextra-search-trigger-kbd">CTRL K</kbd>
+  </button>
+          <a class="hx:p-1 hx:md:p-2 hx:text-current" target="_blank" rel="noreferrer" href="https://github.com/slasher-bot" title="GitHub"><svg height=24 fill="currentColor" viewBox="3 3 18 18">
+  <path d="M12 3C7.0275 3 3 7.12937 3 12.2276C3 16.3109 5.57625 19.7597 9.15374 20.9824C9.60374 21.0631 9.77249 20.7863 9.77249 20.5441C9.77249 20.3249 9.76125 19.5982 9.76125 18.8254C7.5 19.2522 6.915 18.2602 6.735 17.7412C6.63375 17.4759 6.19499 16.6569 5.8125 16.4378C5.4975 16.2647 5.0475 15.838 5.80124 15.8264C6.51 15.8149 7.01625 16.4954 7.18499 16.7723C7.99499 18.1679 9.28875 17.7758 9.80625 17.5335C9.885 16.9337 10.1212 16.53 10.38 16.2993C8.3775 16.0687 6.285 15.2728 6.285 11.7432C6.285 10.7397 6.63375 9.9092 7.20749 9.26326C7.1175 9.03257 6.8025 8.08674 7.2975 6.81794C7.2975 6.81794 8.05125 6.57571 9.77249 7.76377C10.4925 7.55615 11.2575 7.45234 12.0225 7.45234C12.7875 7.45234 13.5525 7.55615 14.2725 7.76377C15.9937 6.56418 16.7475 6.81794 16.7475 6.81794C17.2424 8.08674 16.9275 9.03257 16.8375 9.26326C17.4113 9.9092 17.76 10.7281 17.76 11.7432C17.76 15.2843 15.6563 16.0687 13.6537 16.2993C13.98 16.5877 14.2613 17.1414 14.2613 18.0065C14.2613 19.2407 14.25 20.2326 14.25 20.5441C14.25 20.7863 14.4188 21.0746 14.8688 20.9824C16.6554 20.364 18.2079 19.1866 19.3078 17.6162C20.4077 16.0457 20.9995 14.1611 21 12.2276C21 7.12937 16.9725 3 12 3Z"></path>
+</svg>
+<span class="hx:sr-only">GitHub</span>
+          </a><button type="button" aria-label="Menu" aria-expanded="false" class="hextra-hamburger-menu hx:cursor-pointer hx:-mr-1 hx:rounded-sm hx:p-1 hx:active:bg-gray-400/20 hx:md:hidden hx:hextra-focus-visible-inset"><svg height=24 fill="none" viewBox="0 0 24 24" stroke="currentColor"><g><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8H20"></path></g><g><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16H20"></path></g></svg></button>
+  </nav>
+</div>
+
+  <div class="hx:mx-auto hx:flex hextra-max-page-width">
+    <aside class="hextra-sidebar-container hx:flex hx:flex-col hx:print:hidden hx:md:top-[var(--hextra-navbar-height)] hx:md:shrink-0 hx:md:w-64 hx:md:self-start hx:max-md:[transform:translate3d(0,-100%,0)] hx:md:sticky">
+  <div class="hextra-scrollbar hx:overflow-y-auto hx:overflow-x-hidden hx:p-4 hx:grow hx:md:h-[calc(100vh-var(--hextra-navbar-height)-var(--menu-height))]">
+    <ul class="hx:flex hx:flex-col hx:gap-1 hx:md:hidden">
+      
+      
+              <li class="open"><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="false">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hx:ltr:pr-8 hx:rtl:pl-8 hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+      href="/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Home</span>
+    </a>
+      <button type="button" class="hextra-sidebar-collapsible-button hx:absolute hx:top-1/2 hx:-translate-y-1/2 hx:ltr:right-2 hx:rtl:left-2 hx:shrink-0 hx:cursor-pointer hx:p-0 hx:text-gray-500 hx:dark:text-neutral-400 hx:group-hover:text-gray-900 hx:dark:group-hover:text-gray-50 hx:group-data-[active=true]:text-primary-800 hx:group-data-[active=true]:dark:text-primary-600 hx:hextra-focus-visible-inset" aria-label="Toggle section" aria-expanded="true"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></button>
+  </div><div class="hextra-sidebar-children hx:ltr:pr-0 hx:rtl:pl-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col open"><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="true">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hextra-sidebar-active-item hx:bg-primary-100 hx:font-semibold hx:text-primary-800 hx:contrast-more:border hx:contrast-more:border-primary-500 hx:dark:bg-primary-400/10 hx:dark:text-primary-600 hx:contrast-more:dark:border-primary-500"
+      href="/docs/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Help</span>
+    </a>
+  </div>
+  
+  
+  
+    <ul
+      class='hx:flex hx:flex-col hx:gap-1 hx:relative hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:dark:before:bg-neutral-800 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:pr-3 hx:rtl:before:right-0 hx:ltr:ml-3 hx:rtl:mr-3'
+    ><li>
+              <a
+                href="#items"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Items</a>
+            </li>
+          <li>
+              <a
+                href="#list"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >List</a>
+            </li>
+          <li>
+              <a
+                href="#priority"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Priority</a>
+            </li>
+          <li>
+              <a
+                href="#features"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Features</a>
+            </li>
+          <li>
+              <a
+                href="#experiments"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Experiments</a>
+            </li>
+          <li>
+              <a
+                href="#content"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Content</a>
+            </li>
+          <li>
+              <a
+                href="#progressions"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Progressions</a>
+            </li>
+          <li>
+              <a
+                href="#phase"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Phase</a>
+            </li>
+          <li>
+              <a
+                href="#process"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Process</a>
+            </li>
+          <li>
+              <a
+                href="#log"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Log</a>
+            </li>
+          <li>
+              <a
+                href="#record"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Record</a>
+            </li>
+          <li>
+              <a
+                href="#records"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Records</a>
+            </li>
+          <li>
+              <a
+                href="#journal"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Journal</a>
+            </li>
+          <li>
+              <a
+                href="#private"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Private</a>
+            </li>
+          <li>
+              <a
+                href="#unrecorded"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Unrecorded</a>
+            </li>
+          <li>
+              <a
+                href="#brainstorming"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Brainstorming</a>
+            </li>
+          <li>
+              <a
+                href="#tests"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Tests</a>
+            </li>
+          <li>
+              <a
+                href="#push"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Push</a>
+            </li>
+          <li>
+              <a
+                href="#projects"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Projects</a>
+            </li>
+          <li>
+              <a
+                href="#release"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Release</a>
+            </li>
+          <li>
+              <a
+                href="#package"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Package</a>
+            </li>
+          <li>
+              <a
+                href="#packages"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Packages</a>
+            </li>
+          <li>
+              <a
+                href="#language"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Language</a>
+            </li>
+          <li>
+              <a
+                href="#prose"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Prose</a>
+            </li>
+          <li>
+              <a
+                href="#email"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Email</a>
+            </li>
+          <li>
+              <a
+                href="#load"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Load</a>
+            </li>
+          </ul>
+  
+              
+            </li></ul>
+      </div></li>
+              <li class="open"><div class="hextra-sidebar-item hx:group hx:relative hx:flex hx:items-center" data-active="true">
+    <a
+      class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:grow hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:hextra-focus-visible-inset hextra-sidebar-active-item hx:bg-primary-100 hx:font-semibold hx:text-primary-800 hx:contrast-more:border hx:contrast-more:border-primary-500 hx:dark:bg-primary-400/10 hx:dark:text-primary-600 hx:contrast-more:dark:border-primary-500"
+      href="/docs/"
+      
+    >
+      <span class="hx:min-w-0 [word-break:break-word]">Help</span>
+    </a>
+  </div>
+  
+  
+  
+    <ul
+      class='hx:flex hx:flex-col hx:gap-1 hx:relative hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:dark:before:bg-neutral-800 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:pr-3 hx:rtl:before:right-0 hx:ltr:ml-3 hx:rtl:mr-3'
+    ><li>
+              <a
+                href="#items"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Items</a>
+            </li>
+          <li>
+              <a
+                href="#list"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >List</a>
+            </li>
+          <li>
+              <a
+                href="#priority"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Priority</a>
+            </li>
+          <li>
+              <a
+                href="#features"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Features</a>
+            </li>
+          <li>
+              <a
+                href="#experiments"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Experiments</a>
+            </li>
+          <li>
+              <a
+                href="#content"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Content</a>
+            </li>
+          <li>
+              <a
+                href="#progressions"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Progressions</a>
+            </li>
+          <li>
+              <a
+                href="#phase"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Phase</a>
+            </li>
+          <li>
+              <a
+                href="#process"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Process</a>
+            </li>
+          <li>
+              <a
+                href="#log"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Log</a>
+            </li>
+          <li>
+              <a
+                href="#record"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Record</a>
+            </li>
+          <li>
+              <a
+                href="#records"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Records</a>
+            </li>
+          <li>
+              <a
+                href="#journal"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Journal</a>
+            </li>
+          <li>
+              <a
+                href="#private"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Private</a>
+            </li>
+          <li>
+              <a
+                href="#unrecorded"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Unrecorded</a>
+            </li>
+          <li>
+              <a
+                href="#brainstorming"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Brainstorming</a>
+            </li>
+          <li>
+              <a
+                href="#tests"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Tests</a>
+            </li>
+          <li>
+              <a
+                href="#push"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Push</a>
+            </li>
+          <li>
+              <a
+                href="#projects"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Projects</a>
+            </li>
+          <li>
+              <a
+                href="#release"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Release</a>
+            </li>
+          <li>
+              <a
+                href="#package"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Package</a>
+            </li>
+          <li>
+              <a
+                href="#packages"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Packages</a>
+            </li>
+          <li>
+              <a
+                href="#language"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Language</a>
+            </li>
+          <li>
+              <a
+                href="#prose"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Prose</a>
+            </li>
+          <li>
+              <a
+                href="#email"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Email</a>
+            </li>
+          <li>
+              <a
+                href="#load"
+                class="hx:flex hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [word-break:break-word] hx:cursor-pointer [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] hx:contrast-more:border hx:gap-2 hx:before:opacity-25 hx:before:content-['#'] hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:text-gray-900 hx:contrast-more:dark:text-gray-50 hx:contrast-more:border-transparent hx:contrast-more:hover:border-gray-900 hx:contrast-more:dark:hover:border-gray-50"
+              >Load</a>
+            </li>
+          </ul>
+  </li>
+    </ul>
+
+    <ul class="hx:flex hx:flex-col hx:gap-1 hx:max-md:hidden">
+        
+        
+      </ul>
+    </div>
+  
+  </aside>
+    
+<nav class="hextra-toc hx:order-last hx:hidden hx:w-64 hx:shrink-0 hx:xl:block hx:print:hidden hx:px-4" aria-label="Table of contents">
+    <div class="hextra-scrollbar hx:sticky hx:top-[var(--hextra-navbar-height)] hx:overflow-y-auto hx:pr-4 hx:pt-6 hx:text-sm [hyphens:auto] hx:max-h-[calc(100vh-var(--hextra-navbar-height)-env(safe-area-inset-bottom))] hx:ltr:-mr-4 hx:rtl:-ml-4"><p class="hx:mb-4 hx:font-semibold hx:tracking-tight">On this page</p><ul>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#items">Items
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#list">List
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#priority">Priority
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#features">Features
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#experiments">Experiments
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#content">Content
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#progressions">Progressions
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#phase">Phase
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#process">Process
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#log">Log
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#record">Record
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#records">Records
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#journal">Journal
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#private">Private
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#unrecorded">Unrecorded
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#brainstorming">Brainstorming
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#tests">Tests
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#push">Push
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#projects">Projects
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#release">Release
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#package">Package
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#packages">Packages
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#language">Language
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#prose">Prose
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#email">Email
+        </a>
+      </li>
+      <li class="hx:my-2 hx:scroll-my-6 hx:scroll-py-6">
+        <a class="hx:font-medium hx:inline-block hx:rounded-sm hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-300 hx:contrast-more:text-gray-900 hx:contrast-more:underline hx:contrast-more:dark:text-gray-50 hx:w-full hx:wrap-break-word hx:hextra-focus-visible-inset" href="#load">Load
+        </a>
+      </li></ul>
+      <div class="hx:mt-8 hx:border-t hx:bg-white hx:pt-8 hx:shadow-[0_-12px_16px_white] hx:dark:bg-dark hx:dark:shadow-[0_-12px_16px_#111] hx:sticky hx:bottom-0 hx:flex hx:flex-col hx:items-start hx:gap-2 hx:pb-8 hx:border-gray-200 hx:dark:border-neutral-800 hx:contrast-more:border-t hx:contrast-more:border-neutral-400 hx:contrast-more:shadow-none hx:contrast-more:dark:border-neutral-400">
+        <button id="backToTop" tabindex="-1" class="hx:cursor-pointer hx:transition-all hx:duration-75 hx:opacity-0 hx:text-xs hx:font-medium hx:text-gray-500 hx:hover:text-gray-900 hx:dark:text-gray-400 hx:dark:hover:text-gray-100 hx:contrast-more:text-gray-800 hx:contrast-more:dark:text-gray-50">
+          <span>Scroll to top</span>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" focusable="false" class="hx:inline hx:ltr:ml-1 hx:rtl:mr-1 hx:h-3.5 hx:w-3.5 hx:rounded-full hx:border hx:border-gray-500 hx:hover:border-gray-900 hx:dark:border-gray-400 hx:dark:hover:border-gray-100 hx:contrast-more:border-gray-800 hx:contrast-more:dark:border-gray-50">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+    <article class="hx:w-full hx:break-words hx:flex hx:min-h-[calc(100vh-var(--hextra-navbar-height))] hx:min-w-0 hx:justify-center hx:pb-8 hx:pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+      <main id="content" class="hx:w-full hx:min-w-0 hextra-max-content-width hx:px-6 hx:pt-4 hx:md:px-12">
+        
+        
+        <div class="content">
+          
+            <div class="hx:flex hx:flex-col hx:sm:flex-row hx:items-start hx:sm:items-center hx:sm:justify-between hx:gap-4 hx:mb-4">
+              <h1 class="hx:mb-0">Help</h1>
+              
+            </div>
+          
+          
+          <p>Usage: <code>/&lt;command&gt; [&lt;subcommand&gt;] [&lt;arguments&gt;]</code></p>
+<p>A command typed with no subcommand asks which one is meant, except where a bare command has its own meaning, shown below. A bare /slasher offers topics to learn about. /commands prints the command domain table, one line for each command domain, and /; is an alias of /commands. /shortcuts prints the shortcuts table, and /sc and /: are aliases of /shortcuts. /slasher help prints this help, and /help is an alias of /slasher help.</p>
+<h2>Items<span class="hx:absolute hx:-mt-20" id="items"></span>
+    <a href="#items" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Items hold the project&rsquo;s thinking: ideas, plans, designs, notes, and work to be done, each with a state.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/item new [&lt;kind&gt;]</code></td>
+          <td>Create an item tagged [&lt;kind&gt;], or [idea] with no kind. Any kind may be named.</td>
+      </tr>
+      <tr>
+          <td><code>/item &lt;kind&gt;</code></td>
+          <td>An alias of /item new &lt;kind&gt;, where the kind is not also a subcommand of /item</td>
+      </tr>
+      <tr>
+          <td><code>/item idea</code>, <code>/idea</code></td>
+          <td>Create an item tagged [idea]</td>
+      </tr>
+      <tr>
+          <td><code>/item improvement</code>, <code>/improvement</code></td>
+          <td>Create an item tagged [improvement]</td>
+      </tr>
+      <tr>
+          <td><code>/item correction</code>, <code>/correction</code></td>
+          <td>Create an item tagged [correction] [work] [rework]</td>
+      </tr>
+      <tr>
+          <td><code>/item rework</code>, <code>/rework</code></td>
+          <td>Create an item tagged [rework] [work] [correction]</td>
+      </tr>
+      <tr>
+          <td><code>/item work</code>, <code>/work</code>, <code>/work-item</code></td>
+          <td>Create an item tagged [work]</td>
+      </tr>
+      <tr>
+          <td><code>/item plan</code>, <code>/plan</code></td>
+          <td>Create an item tagged [plan]</td>
+      </tr>
+      <tr>
+          <td><code>/item design</code>, <code>/design</code></td>
+          <td>Create an item tagged [design]</td>
+      </tr>
+      <tr>
+          <td><code>/item aspiration</code>, <code>/aspiration</code></td>
+          <td>Create an item tagged [aspiration]</td>
+      </tr>
+      <tr>
+          <td><code>/item goal</code>, <code>/goal</code></td>
+          <td>Create an item tagged [goal]</td>
+      </tr>
+      <tr>
+          <td><code>/item note</code>, <code>/note</code></td>
+          <td>Record a note</td>
+      </tr>
+      <tr>
+          <td><code>/notes [&lt;n&gt;]</code></td>
+          <td>List the notes, or the n most recent</td>
+      </tr>
+      <tr>
+          <td><code>/item mistake</code>, <code>/mistake</code></td>
+          <td>Create an item tagged [mistake]</td>
+      </tr>
+      <tr>
+          <td><code>/item problem</code>, <code>/problem</code></td>
+          <td>Create an item tagged [problem]</td>
+      </tr>
+      <tr>
+          <td><code>/item brainstorm</code></td>
+          <td>Create an item tagged [brainstorm]. A brainstorm that names no kind ends as one</td>
+      </tr>
+      <tr>
+          <td><code>/item list &lt;state&gt;</code></td>
+          <td>List items in a state &lt;state&gt;: any item state, or &ldquo;current&rdquo; (Open, Active, and Progression)</td>
+      </tr>
+      <tr>
+          <td><code>/item status [&lt;item&gt;]</code></td>
+          <td>The item&rsquo;s state, what exists, and what is left. &lt;item&gt;: its row in the last list, as i6, a datetime, or words from the title. With none, the Active item</td>
+      </tr>
+      <tr>
+          <td><code>/item start</code>, <code>/start</code></td>
+          <td>Open, or Recorded for a goal or an aspiration -&gt; Active</td>
+      </tr>
+      <tr>
+          <td><code>/item complete</code>, <code>/complete</code></td>
+          <td>-&gt; the kind&rsquo;s concluding state: Realized, Completed, Corrected, or Resolved</td>
+      </tr>
+      <tr>
+          <td><code>/conclude [&lt;record&gt;]</code></td>
+          <td>The work under way, or the record named, -&gt; the concluding state you select</td>
+      </tr>
+      <tr>
+          <td><code>/cw [&lt;record&gt;]</code></td>
+          <td>An alias of /conclude</td>
+      </tr>
+      <tr>
+          <td><code>/item realize</code>, <code>/realize</code></td>
+          <td>-&gt; Realized</td>
+      </tr>
+      <tr>
+          <td><code>/item defer</code>, <code>/defer</code></td>
+          <td>-&gt; Deferred (kept to do later)</td>
+      </tr>
+      <tr>
+          <td><code>/item suspend</code>, <code>/suspend</code></td>
+          <td>-&gt; Suspended</td>
+      </tr>
+      <tr>
+          <td><code>/item discontinue</code>, <code>/discontinue</code></td>
+          <td>-&gt; Discontinued (no plan to do it)</td>
+      </tr>
+      <tr>
+          <td><code>/item obsolete</code>, <code>/obsolete</code></td>
+          <td>-&gt; Obsolete</td>
+      </tr>
+      <tr>
+          <td><code>/item supersede</code>, <code>/supersede</code></td>
+          <td>-&gt; Superseded, naming the replacement</td>
+      </tr>
+      <tr>
+          <td><code>/item abandon</code>, <code>/abandon</code></td>
+          <td>-&gt; Abandoned</td>
+      </tr>
+      <tr>
+          <td><code>/item resume</code>, <code>/resume</code></td>
+          <td>Any state but Open, Active, or Recorded -&gt; Open or Active</td>
+      </tr>
+  </tbody>
+</table>
+<p>Each state change also acts on a feature or an experiment, and asks which record is meant where the words do not say. A state the record cannot take is refused. /affirm, /refute, and /inconclusive act on a feature or an experiment only.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/item help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+      <tr>
+          <td><code>/note help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<p>A bare /idea is /idea new. A bare /note is /note new. A kind that is also a subcommand, such as list, is created with /item new list.</p>
+<h2>List<span class="hx:absolute hx:-mt-20" id="list"></span>
+    <a href="#list" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>A list holds entries in priority order, with a Completed section of the entries that are finished. Each entry may name the record that carries its work.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/list new &lt;title&gt;</code></td>
+          <td>Create a list</td>
+      </tr>
+      <tr>
+          <td><code>/list &lt;list&gt;</code></td>
+          <td>Print the list, and make it the current list. &lt;list&gt;: its row in the last list, as i6, a datetime, or words</td>
+      </tr>
+      <tr>
+          <td><code>/list add &lt;title&gt; [at &lt;n&gt;]</code></td>
+          <td>Add an entry to the current list, at the bottom or at position n</td>
+      </tr>
+      <tr>
+          <td><code>/list move &lt;n&gt; to &lt;m&gt;</code></td>
+          <td>Move entry n to position m</td>
+      </tr>
+      <tr>
+          <td><code>/list top &lt;n&gt;</code></td>
+          <td>Move entry n to the top</td>
+      </tr>
+      <tr>
+          <td><code>/list link &lt;n&gt; &lt;record&gt;</code></td>
+          <td>Name the record that carries entry n</td>
+      </tr>
+      <tr>
+          <td><code>/list complete &lt;n&gt; [&lt;date&gt;]</code></td>
+          <td>Move entry n to the Completed section, with the date given or today&rsquo;s</td>
+      </tr>
+      <tr>
+          <td><code>/lists</code></td>
+          <td>List the Open and Active lists</td>
+      </tr>
+      <tr>
+          <td><code>/list help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Priority<span class="hx:absolute hx:-mt-20" id="priority"></span>
+    <a href="#priority" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands act on the Priorities list without naming it. The Priorities list is the list tagged [priorities-list].</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/priorities</code>, <code>/ps</code></td>
+          <td>Print the priorities, without the Completed section</td>
+      </tr>
+      <tr>
+          <td><code>/priority add &lt;title&gt; [at &lt;n&gt;]</code></td>
+          <td>Add an entry, at the bottom or at position n</td>
+      </tr>
+      <tr>
+          <td><code>/priority &lt;title&gt;</code></td>
+          <td>Add an entry at the bottom, as /priority add does</td>
+      </tr>
+      <tr>
+          <td><code>/priority new &lt;title&gt; [at &lt;n&gt;]</code></td>
+          <td>An alias of /priority add</td>
+      </tr>
+      <tr>
+          <td><code>/priority move &lt;n&gt; to &lt;m&gt;</code></td>
+          <td>Move entry n to position m</td>
+      </tr>
+      <tr>
+          <td><code>/priority top &lt;n&gt;</code></td>
+          <td>Move entry n to the top</td>
+      </tr>
+      <tr>
+          <td><code>/priority link &lt;n&gt; &lt;record&gt;</code></td>
+          <td>Name the record that carries entry n</td>
+      </tr>
+      <tr>
+          <td><code>/priority complete &lt;n&gt; [&lt;date&gt;]</code></td>
+          <td>Move entry n to the Completed section, with the date given or today&rsquo;s</td>
+      </tr>
+      <tr>
+          <td><code>/priority help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Features<span class="hx:absolute hx:-mt-20" id="features"></span>
+    <a href="#features" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>A feature builds something the project needs, on its own branch or worktree, to a declared end. Features and experiments are both kinds of progressions.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/feature new</code></td>
+          <td>Write an Open record. start creates its branch</td>
+      </tr>
+      <tr>
+          <td><code>/feature new with phases</code></td>
+          <td>Create it, asking for its phases</td>
+      </tr>
+      <tr>
+          <td><code>/feature status [&lt;feature&gt;]</code></td>
+          <td>Phases, state, what exists, and what is left. &lt;feature&gt;: its row in the last list, as pB, a datetime, or words from the title</td>
+      </tr>
+      <tr>
+          <td><code>/feature start</code>, <code>/start</code></td>
+          <td>Open -&gt; Active, or, where none is Open, create one Active</td>
+      </tr>
+      <tr>
+          <td><code>/feature complete</code>, <code>/complete</code></td>
+          <td>-&gt; Completed, or asks which state where there is a forecast</td>
+      </tr>
+      <tr>
+          <td><code>/feature affirm</code>, <code>/affirm</code></td>
+          <td>-&gt; Affirmed (operator&rsquo;s declaration only)</td>
+      </tr>
+      <tr>
+          <td><code>/feature refute</code>, <code>/refute</code></td>
+          <td>-&gt; Refuted</td>
+      </tr>
+      <tr>
+          <td><code>/feature inconclusive</code>, <code>/inconclusive</code></td>
+          <td>-&gt; Inconclusive</td>
+      </tr>
+      <tr>
+          <td><code>/feature defer</code>, <code>/defer</code></td>
+          <td>-&gt; Deferred (kept to do later)</td>
+      </tr>
+      <tr>
+          <td><code>/feature suspend</code>, <code>/suspend</code></td>
+          <td>-&gt; Suspended</td>
+      </tr>
+      <tr>
+          <td><code>/feature discontinue</code>, <code>/discontinue</code></td>
+          <td>-&gt; Discontinued (no plan to do it)</td>
+      </tr>
+      <tr>
+          <td><code>/feature obsolete</code>, <code>/obsolete</code></td>
+          <td>-&gt; Obsolete</td>
+      </tr>
+      <tr>
+          <td><code>/feature supersede</code>, <code>/supersede</code></td>
+          <td>-&gt; Superseded, naming the replacement</td>
+      </tr>
+      <tr>
+          <td><code>/feature abandon</code>, <code>/abandon</code></td>
+          <td>-&gt; Abandoned</td>
+      </tr>
+      <tr>
+          <td><code>/feature resume</code>, <code>/resume</code></td>
+          <td>Any state but Open or Active -&gt; Active</td>
+      </tr>
+      <tr>
+          <td><code>/features [current] [&lt;n&gt;]</code></td>
+          <td>The current features, or the n most recent</td>
+      </tr>
+      <tr>
+          <td><code>/feature help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<p>Any kind opens with a question or an intent. No forecast question is asked. A forecast is stated where you give one, and the verdict is asked when work with a forecast completes.</p>
+<h2>Experiments<span class="hx:absolute hx:-mt-20" id="experiments"></span>
+    <a href="#experiments" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>An experiment tests a question on its own branch or worktree, to a declared end. Features and experiments are both kinds of progressions.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/experiment new</code></td>
+          <td>Write an Open record. start creates its branch</td>
+      </tr>
+      <tr>
+          <td><code>/experiment new with phases</code></td>
+          <td>Create it, asking for its phases</td>
+      </tr>
+      <tr>
+          <td><code>/experiment status [&lt;experiment&gt;]</code></td>
+          <td>Phases, state, what exists, and what is left. &lt;experiment&gt;: its row in the last list, as pB, a datetime, or words from the title</td>
+      </tr>
+      <tr>
+          <td><code>/experiment start</code>, <code>/start</code></td>
+          <td>Open -&gt; Active, or, where none is Open, create one Active</td>
+      </tr>
+      <tr>
+          <td><code>/experiment complete</code>, <code>/complete</code></td>
+          <td>-&gt; Completed, or asks which state where there is a forecast</td>
+      </tr>
+      <tr>
+          <td><code>/experiment affirm</code>, <code>/affirm</code></td>
+          <td>-&gt; Affirmed (operator&rsquo;s declaration only)</td>
+      </tr>
+      <tr>
+          <td><code>/experiment refute</code>, <code>/refute</code></td>
+          <td>-&gt; Refuted</td>
+      </tr>
+      <tr>
+          <td><code>/experiment inconclusive</code>, <code>/inconclusive</code></td>
+          <td>-&gt; Inconclusive</td>
+      </tr>
+      <tr>
+          <td><code>/experiment defer</code>, <code>/defer</code></td>
+          <td>-&gt; Deferred (kept to do later)</td>
+      </tr>
+      <tr>
+          <td><code>/experiment suspend</code>, <code>/suspend</code></td>
+          <td>-&gt; Suspended</td>
+      </tr>
+      <tr>
+          <td><code>/experiment discontinue</code>, <code>/discontinue</code></td>
+          <td>-&gt; Discontinued (no plan to do it)</td>
+      </tr>
+      <tr>
+          <td><code>/experiment obsolete</code>, <code>/obsolete</code></td>
+          <td>-&gt; Obsolete</td>
+      </tr>
+      <tr>
+          <td><code>/experiment supersede</code>, <code>/supersede</code></td>
+          <td>-&gt; Superseded, naming the replacement</td>
+      </tr>
+      <tr>
+          <td><code>/experiment abandon</code>, <code>/abandon</code></td>
+          <td>-&gt; Abandoned</td>
+      </tr>
+      <tr>
+          <td><code>/experiment resume</code>, <code>/resume</code></td>
+          <td>Any state but Open or Active -&gt; Active</td>
+      </tr>
+      <tr>
+          <td><code>/experiments [current] [&lt;n&gt;]</code></td>
+          <td>The current experiments, or the n most recent</td>
+      </tr>
+      <tr>
+          <td><code>/experiment help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Content<span class="hx:absolute hx:-mt-20" id="content"></span>
+    <a href="#content" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Content is a piece of writing, built on its own branch or worktree to a declared end. It is a kind of progression, without the steps that serve only code.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/content new</code></td>
+          <td>Write an Open record. start creates its branch</td>
+      </tr>
+      <tr>
+          <td><code>/content status [&lt;content&gt;]</code></td>
+          <td>Phases, state, what exists, and what is left. &lt;content&gt;: its row in the last list, as pB, a datetime, or words from the title</td>
+      </tr>
+      <tr>
+          <td><code>/content start</code>, <code>/start</code></td>
+          <td>Open -&gt; Active, or, where none is Open, create one Active</td>
+      </tr>
+      <tr>
+          <td><code>/content complete</code>, <code>/complete</code></td>
+          <td>Offer a review, then -&gt; Completed</td>
+      </tr>
+      <tr>
+          <td><code>/content defer</code>, <code>/defer</code></td>
+          <td>-&gt; Deferred (kept to do later)</td>
+      </tr>
+      <tr>
+          <td><code>/content suspend</code>, <code>/suspend</code></td>
+          <td>-&gt; Suspended</td>
+      </tr>
+      <tr>
+          <td><code>/content discontinue</code>, <code>/discontinue</code></td>
+          <td>-&gt; Discontinued (no plan to do it)</td>
+      </tr>
+      <tr>
+          <td><code>/content obsolete</code>, <code>/obsolete</code></td>
+          <td>-&gt; Obsolete</td>
+      </tr>
+      <tr>
+          <td><code>/content supersede</code>, <code>/supersede</code></td>
+          <td>-&gt; Superseded, naming the replacement</td>
+      </tr>
+      <tr>
+          <td><code>/content abandon</code>, <code>/abandon</code></td>
+          <td>-&gt; Abandoned</td>
+      </tr>
+      <tr>
+          <td><code>/content resume</code>, <code>/resume</code></td>
+          <td>Any state but Open or Active -&gt; Active</td>
+      </tr>
+      <tr>
+          <td><code>/content list</code></td>
+          <td>The current content, as /contents</td>
+      </tr>
+      <tr>
+          <td><code>/contents [current] [&lt;n&gt;]</code></td>
+          <td>The current content, or the n most recent</td>
+      </tr>
+      <tr>
+          <td><code>/content help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<p>Content states no forecast and reaches no verdict. Where the prose package is active, /content complete offers a critique, numbered suggestions, or a line edit before the merge.</p>
+<h2>Progressions<span class="hx:absolute hx:-mt-20" id="progressions"></span>
+    <a href="#progressions" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>A progression is a bounded piece of work on its own branch or worktree, to a declared end. These commands create one with no kind, and list the current progressions of every kind: features, experiments, and those with no kind.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/progression new</code></td>
+          <td>Write an Open record, titled Progression — &lt;name&gt;. start creates its branch</td>
+      </tr>
+      <tr>
+          <td><code>/progression new with phases</code></td>
+          <td>Create it, asking for its phases</td>
+      </tr>
+      <tr>
+          <td><code>/progression status [&lt;progression&gt;]</code></td>
+          <td>Phases, state, what exists, and what is left</td>
+      </tr>
+      <tr>
+          <td><code>/progression start</code></td>
+          <td>Open -&gt; Active, or, where none is Open, create one Active</td>
+      </tr>
+      <tr>
+          <td><code>/progression complete</code></td>
+          <td>-&gt; Completed, or asks which state where there is a forecast</td>
+      </tr>
+      <tr>
+          <td><code>/progression affirm</code>, <code>refute</code>, <code>inconclusive</code></td>
+          <td>-&gt; the verdict (affirm is the operator&rsquo;s declaration only)</td>
+      </tr>
+      <tr>
+          <td><code>/progression defer</code>, <code>suspend</code>, <code>discontinue</code>, <code>obsolete</code>, <code>supersede</code>, <code>abandon</code></td>
+          <td>-&gt; that state</td>
+      </tr>
+      <tr>
+          <td><code>/progression resume</code></td>
+          <td>Any state but Open or Active -&gt; Active</td>
+      </tr>
+      <tr>
+          <td><code>/implementation</code></td>
+          <td>An alias of /progression. A progression it creates is titled Implementation — &lt;name&gt;, on an implementation/ branch</td>
+      </tr>
+      <tr>
+          <td><code>/progressions [current] [&lt;n&gt;]</code></td>
+          <td>The current progressions of every kind, or the n most recent</td>
+      </tr>
+      <tr>
+          <td><code>/implementations</code></td>
+          <td>An alias of /progressions</td>
+      </tr>
+      <tr>
+          <td><code>/progression help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Phase<span class="hx:absolute hx:-mt-20" id="phase"></span>
+    <a href="#phase" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Phases split a feature or an experiment into steps, run one at a time, each on its own sub branch.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/phase</code>, <code>/phase current</code></td>
+          <td>The current phase, its goal, and its branch</td>
+      </tr>
+      <tr>
+          <td><code>/phase status</code></td>
+          <td>The phases, the current one emphasized, and its goal</td>
+      </tr>
+      <tr>
+          <td><code>/phase new &lt;name&gt;</code></td>
+          <td>Create a phase after the last</td>
+      </tr>
+      <tr>
+          <td><code>/phase start</code></td>
+          <td>Start the next phase</td>
+      </tr>
+      <tr>
+          <td><code>/phase complete</code></td>
+          <td>-&gt; Completed, merged into the progression</td>
+      </tr>
+      <tr>
+          <td><code>/phase affirm</code></td>
+          <td>-&gt; Affirmed (operator&rsquo;s declaration only)</td>
+      </tr>
+      <tr>
+          <td><code>/phase refute</code></td>
+          <td>-&gt; Refuted (the phase&rsquo;s proposition is not realized)</td>
+      </tr>
+      <tr>
+          <td><code>/phase inconclusive</code></td>
+          <td>-&gt; Inconclusive</td>
+      </tr>
+  </tbody>
+</table>
+<p>A phase is not asked whether it states a forecast. It states one where you give one. A phase with one is asked the verdict question when it completes.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/phases</code></td>
+          <td>List the phases, the current one emphasized</td>
+      </tr>
+      <tr>
+          <td><code>/phase help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Process<span class="hx:absolute hx:-mt-20" id="process"></span>
+    <a href="#process" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands move the work under way along: take its next step, or say what was done and what&rsquo;s next.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/items</code></td>
+          <td>Every item, whatever its state</td>
+      </tr>
+      <tr>
+          <td><code>/items current</code></td>
+          <td>The current items (/item list current)</td>
+      </tr>
+      <tr>
+          <td><code>/i</code></td>
+          <td>An alias of /items current</td>
+      </tr>
+      <tr>
+          <td><code>/current [&lt;n&gt;]</code></td>
+          <td>The current items, or the n most recent, then the current features and experiments</td>
+      </tr>
+      <tr>
+          <td><code>/' [&lt;n&gt;]</code></td>
+          <td>An alias of /current</td>
+      </tr>
+      <tr>
+          <td><code>/recent</code></td>
+          <td>Brief summary of recent work, and what&rsquo;s next</td>
+      </tr>
+      <tr>
+          <td><code>/.</code></td>
+          <td>An alias of /recent</td>
+      </tr>
+      <tr>
+          <td><code>/work-status [&lt;record&gt;]</code></td>
+          <td>The status of the work under way, or of the item, feature, experiment, or content named</td>
+      </tr>
+      <tr>
+          <td><code>/ws [&lt;record&gt;]</code></td>
+          <td>An alias of /work-status</td>
+      </tr>
+      <tr>
+          <td><code>/next</code></td>
+          <td>Proceed to the next step in the current multi-step process or with the action that the agent is suggesting, or resume interrupted work</td>
+      </tr>
+      <tr>
+          <td><code>/proceed</code></td>
+          <td>An alias of /next</td>
+      </tr>
+      <tr>
+          <td><code>/next?</code></td>
+          <td>&ldquo;What are we doing?&rdquo; or &ldquo;what&rsquo;s next?&rdquo; The next step in the current multi-step process, or the step that has been interrupted.</td>
+      </tr>
+      <tr>
+          <td><code>/unattended &lt;request&gt;</code></td>
+          <td>Carry out the request on the agent&rsquo;s own, after a plan is proposed</td>
+      </tr>
+      <tr>
+          <td><code>/! &lt;request&gt;</code></td>
+          <td>An alias of /unattended</td>
+      </tr>
+      <tr>
+          <td><code>/ask-again</code></td>
+          <td>Repeat the agent&rsquo;s previous multiple-choice question</td>
+      </tr>
+      <tr>
+          <td><code>/aa</code></td>
+          <td>An alias of /ask-again</td>
+      </tr>
+      <tr>
+          <td><code>/pros-and-cons [&lt;words&gt;]</code></td>
+          <td>Give each option of the agent&rsquo;s last question with its pros and cons. Then /ask-again puts the question again</td>
+      </tr>
+      <tr>
+          <td><code>/??</code></td>
+          <td>An alias of /pros-and-cons</td>
+      </tr>
+      <tr>
+          <td><code>/estimate-confidence</code></td>
+          <td>The agent&rsquo;s confidence of proceeding unattended from where the work stands</td>
+      </tr>
+      <tr>
+          <td><code>/%</code></td>
+          <td>An alias of /estimate-confidence</td>
+      </tr>
+      <tr>
+          <td><code>/process help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Log<span class="hx:absolute hx:-mt-20" id="log"></span>
+    <a href="#log" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>The log records what was decided and when, and a work session record tells the story of a stretch of work.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/log</code></td>
+          <td>Write a log entry for the current work</td>
+      </tr>
+      <tr>
+          <td><code>/log &lt;message&gt;</code></td>
+          <td>Write a log entry with this message</td>
+      </tr>
+      <tr>
+          <td><code>/log summary</code></td>
+          <td>Summarize the log</td>
+      </tr>
+      <tr>
+          <td><code>/decision [&lt;decision&gt;]</code></td>
+          <td>Log a decision, tagged [decision]</td>
+      </tr>
+      <tr>
+          <td><code>/work-session new | amend</code></td>
+          <td>Write or amend a work session record</td>
+      </tr>
+      <tr>
+          <td><code>/log help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Record<span class="hx:absolute hx:-mt-20" id="record"></span>
+    <a href="#record" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands print or copy the path of, print, or open the most recent principal record, open or print any record by name, and open or print the last record or text worked on.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/record</code></td>
+          <td>Print the record&rsquo;s path</td>
+      </tr>
+      <tr>
+          <td><code>/record copy</code></td>
+          <td>Copy the record&rsquo;s path to the clipboard</td>
+      </tr>
+      <tr>
+          <td><code>/record print</code></td>
+          <td>Print the record&rsquo;s contents</td>
+      </tr>
+      <tr>
+          <td><code>/record open</code></td>
+          <td>Open the record in its default application</td>
+      </tr>
+      <tr>
+          <td><code>/open &lt;record&gt;</code></td>
+          <td>Open the record named in its default application. &lt;record&gt;: its row in the last list, as i3 or pB, a file name prefix, a path, or words from its title</td>
+      </tr>
+      <tr>
+          <td><code>/open</code></td>
+          <td>Open the last record or the last text worked on, whichever is more recent</td>
+      </tr>
+      <tr>
+          <td><code>/print &lt;record&gt;</code></td>
+          <td>Print the record named. &lt;record&gt;: as for /open</td>
+      </tr>
+      <tr>
+          <td><code>/print</code></td>
+          <td>Print the last record or the last text worked on, whichever is more recent</td>
+      </tr>
+      <tr>
+          <td><code>/record help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Records<span class="hx:absolute hx:-mt-20" id="records"></span>
+    <a href="#records" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>The records line ends a reply that wrote a record, with the full path of the record it is about.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/records</code>, <code>/records show</code></td>
+          <td>Print every record the previous reply wrote. A reply prints its principal record alone</td>
+      </tr>
+      <tr>
+          <td><code>/records help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Journal<span class="hx:absolute hx:-mt-20" id="journal"></span>
+    <a href="#journal" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>The journal is the writer&rsquo;s own record of what they think, either stored with the project or kept in a private journal.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/journal</code>, <code>/journal new</code>, <code>/journal entry</code></td>
+          <td>Write an entry in the project journal</td>
+      </tr>
+      <tr>
+          <td><code>/journal private</code></td>
+          <td>Write a private journal entry</td>
+      </tr>
+      <tr>
+          <td><code>/journal read private</code></td>
+          <td>Read the private journal</td>
+      </tr>
+      <tr>
+          <td><code>/journal list [&lt;timespan&gt;]</code></td>
+          <td>List entries by date, all or within a timespan</td>
+      </tr>
+      <tr>
+          <td><code>/journal publish-private</code></td>
+          <td>Move a private entry to the project journal (requires confirmation)</td>
+      </tr>
+      <tr>
+          <td><code>/journal help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Private<span class="hx:absolute hx:-mt-20" id="private"></span>
+    <a href="#private" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Anything given to /private is recorded only in the private directory, outside the project&rsquo;s repository, and is read only on command.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/private</code></td>
+          <td>Start a private session, whose records all go to the private directory</td>
+      </tr>
+      <tr>
+          <td><code>/private end</code></td>
+          <td>End the private session. After 4 minutes with no prompt, the agent asks whether to continue it or end it</td>
+      </tr>
+      <tr>
+          <td><code>/private &lt;file path&gt;</code></td>
+          <td>Copy the file to the private directory</td>
+      </tr>
+      <tr>
+          <td><code>/private &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction in a private session, then end the session</td>
+      </tr>
+      <tr>
+          <td><code>/private item &lt;words&gt;</code></td>
+          <td>Write a private item</td>
+      </tr>
+      <tr>
+          <td><code>/private log &lt;words&gt;</code></td>
+          <td>Write a private log entry</td>
+      </tr>
+      <tr>
+          <td><code>/private journal &lt;words&gt;</code></td>
+          <td>Write a private journal entry</td>
+      </tr>
+      <tr>
+          <td><code>/private session &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction in a private session, then end the session</td>
+      </tr>
+      <tr>
+          <td><code>/private session end</code></td>
+          <td>End the private session, as /private end does</td>
+      </tr>
+      <tr>
+          <td><code>/private read &lt;name&gt;</code></td>
+          <td>Read a private record</td>
+      </tr>
+      <tr>
+          <td><code>/private list [&lt;kind&gt;]</code></td>
+          <td>List the private records</td>
+      </tr>
+  </tbody>
+</table>
+<p>Starting a private session ends an unrecorded one, and the reverse.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/private help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Unrecorded<span class="hx:absolute hx:-mt-20" id="unrecorded"></span>
+    <a href="#unrecorded" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>An unrecorded session writes no record anywhere, in the project or in the private directory. The agent still answers and prints every reply, and files that are not records still change.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/unrecorded</code></td>
+          <td>Start an unrecorded session</td>
+      </tr>
+      <tr>
+          <td><code>/unrecorded &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction unrecorded, then end the unrecorded session</td>
+      </tr>
+      <tr>
+          <td><code>/unrecorded end</code></td>
+          <td>End the unrecorded session. After 4 minutes with no prompt, the agent asks whether to continue it or end it</td>
+      </tr>
+  </tbody>
+</table>
+<p>Starting an unrecorded session ends a private one, and the reverse.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/unrecorded help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Brainstorming<span class="hx:absolute hx:-mt-20" id="brainstorming"></span>
+    <a href="#brainstorming" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Brainstorming records points as they are said, freeform in no order, and organizes them when the writer is done.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/brainstorm</code>, <code>/brainstorm start</code></td>
+          <td>Start brainstorming</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm end</code></td>
+          <td>End it, and organize what was said into a [brainstorm] item</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm suspend</code></td>
+          <td>Suspend the brainstorm</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm resume</code></td>
+          <td>Resume a brainstorm that has ended or is suspended</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm &lt;kind&gt;</code></td>
+          <td>Brainstorm and record it in an item of that kind &lt;kind&gt;: idea, work, plan, design, aspiration, goal, note, mistake, or problem</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm into &lt;record&gt;</code></td>
+          <td>Brainstorm and add it at the end of an existing item or progression record &lt;record&gt;: its row in the last list, as i3, a datetime, or words</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm &lt;text&gt;</code></td>
+          <td>Brainstorm the text as one point, and end</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm &lt;kind&gt; &lt;text&gt;</code></td>
+          <td>Brainstorm the text as one point into an item of that kind, and end</td>
+      </tr>
+      <tr>
+          <td><code>/brainstorm help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Tests<span class="hx:absolute hx:-mt-20" id="tests"></span>
+    <a href="#tests" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands run the project&rsquo;s tests, or other compliance routines, quality checks, and report on them.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/test</code></td>
+          <td>Run the automated suite</td>
+      </tr>
+      <tr>
+          <td><code>/test interactive [&lt;test&gt;]</code></td>
+          <td>Run an interactive test, or ask which</td>
+      </tr>
+      <tr>
+          <td><code>/test report</code>, <code>/test-report</code></td>
+          <td>Classify the suite</td>
+      </tr>
+      <tr>
+          <td><code>/test tree</code>, <code>/test-tree</code></td>
+          <td>Run the suite and print its context tree</td>
+      </tr>
+      <tr>
+          <td><code>/test help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Push<span class="hx:absolute hx:-mt-20" id="push"></span>
+    <a href="#push" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands commit the work and push the current branch to its remote, and never force.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/push</code></td>
+          <td>Push the current branch to its upstream</td>
+      </tr>
+      <tr>
+          <td><code>/p</code></td>
+          <td>An alias of /push</td>
+      </tr>
+      <tr>
+          <td><code>/commit</code></td>
+          <td>Run the suite, then commit the work on the current branch, and push nothing</td>
+      </tr>
+      <tr>
+          <td><code>/c</code></td>
+          <td>An alias of /commit</td>
+      </tr>
+      <tr>
+          <td><code>/commit-and-push</code></td>
+          <td>Run the suite, commit the work, then push the current branch</td>
+      </tr>
+      <tr>
+          <td><code>/cp</code></td>
+          <td>An alias of /commit-and-push</td>
+      </tr>
+      <tr>
+          <td><code>/push help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Projects<span class="hx:absolute hx:-mt-20" id="projects"></span>
+    <a href="#projects" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>This command lists the Slasher projects registered on this machine. The list helps move ideas, new patterns, and corrections into other projects.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/projects</code></td>
+          <td>The machine&rsquo;s registry of Slasher projects, and the workspace&rsquo;s own list in a workspace</td>
+      </tr>
+      <tr>
+          <td><code>/projects -workspace &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction in this project&rsquo;s workspace project</td>
+      </tr>
+      <tr>
+          <td><code>/workspace &lt;instruction&gt;</code></td>
+          <td>An alias of /projects -workspace</td>
+      </tr>
+      <tr>
+          <td><code>/projects -system &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction in the machine&rsquo;s system project</td>
+      </tr>
+      <tr>
+          <td><code>/system &lt;instruction&gt;</code></td>
+          <td>An alias of /projects -system</td>
+      </tr>
+      <tr>
+          <td><code>/projects -slasher-home &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction in the Slasher home directory</td>
+      </tr>
+      <tr>
+          <td><code>/slasher-home &lt;instruction&gt;</code></td>
+          <td>An alias of /projects -slasher-home</td>
+      </tr>
+      <tr>
+          <td><code>/projects &lt;name&gt; &lt;instruction&gt;</code></td>
+          <td>Carry out the instruction in the registered project of that name</td>
+      </tr>
+      <tr>
+          <td><code>/projects help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Release<span class="hx:absolute hx:-mt-20" id="release"></span>
+    <a href="#release" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>This command presents the candidates for a package&rsquo;s next version, for the engineer to choose.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/release</code></td>
+          <td>Choose the next version</td>
+      </tr>
+      <tr>
+          <td><code>/release help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Package<span class="hx:absolute hx:-mt-20" id="package"></span>
+    <a href="#package" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands manage the installed packages: which are active, updating them, and installing Slasher.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/package activate &lt;package&gt;</code></td>
+          <td>Activate an installed package</td>
+      </tr>
+      <tr>
+          <td><code>/package deactivate &lt;package&gt;</code></td>
+          <td>Deactivate an installed package</td>
+      </tr>
+      <tr>
+          <td><code>/package update &lt;package&gt;</code></td>
+          <td>Update one installed package, and run the migrations it brings. To update many, /packages update</td>
+      </tr>
+      <tr>
+          <td><code>/package install</code></td>
+          <td>Install Slasher</td>
+      </tr>
+      <tr>
+          <td><code>/install [&lt;set or packages&gt;]</code></td>
+          <td>Install Slasher where it is not installed</td>
+      </tr>
+      <tr>
+          <td><code>/package-set</code></td>
+          <td>Show the active package set</td>
+      </tr>
+      <tr>
+          <td><code>/package-set &lt;set or packages&gt;</code></td>
+          <td>Declare the package set</td>
+      </tr>
+      <tr>
+          <td><code>/package help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Packages<span class="hx:absolute hx:-mt-20" id="packages"></span>
+    <a href="#packages" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands list the installed packages, update them, and act on one package.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/packages</code></td>
+          <td>List the installed packages, whether each is active, and what each is</td>
+      </tr>
+      <tr>
+          <td><code>/packages update [&lt;package&gt;...]</code></td>
+          <td>Update every installed package, or the packages named, and run the migrations they bring</td>
+      </tr>
+      <tr>
+          <td><code>/packages &lt;package&gt; [&lt;act&gt;]</code></td>
+          <td>Act on one package. &lt;act&gt;: update, activate, or deactivate. With no act, asks which</td>
+      </tr>
+      <tr>
+          <td><code>/packages help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Language<span class="hx:absolute hx:-mt-20" id="language"></span>
+    <a href="#language" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands work on language: reserving a word, ETE, Slasher&rsquo;s implementation of STE and its extensions, and clarifying language, often the agent&rsquo;s.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/clarify</code></td>
+          <td>Explain the previous answer again using what the agent knows of the engineer&rsquo;s understanding</td>
+      </tr>
+      <tr>
+          <td><code>/?</code></td>
+          <td>An alias of /clarify</td>
+      </tr>
+      <tr>
+          <td><code>/expand</code></td>
+          <td>Expand the previous answer</td>
+      </tr>
+      <tr>
+          <td><code>/brief [&lt;request&gt;]</code></td>
+          <td>Answer the request in brief, or give the previous answer again in brief</td>
+      </tr>
+      <tr>
+          <td><code>/reserve &lt;word&gt;</code></td>
+          <td>Reserve a word, in six steps</td>
+      </tr>
+      <tr>
+          <td><code>/ete [&lt;text&gt;]</code></td>
+          <td>Say the previous answer, or the text, in Eventide Technical English</td>
+      </tr>
+      <tr>
+          <td><code>/language help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Prose<span class="hx:absolute hx:-mt-20" id="prose"></span>
+    <a href="#prose" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands review content: walk it paragraph by paragraph, suggest numbered edits, or critique it whole.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/prose line-edit [&lt;content&gt;]</code></td>
+          <td>Walk the content paragraph by paragraph, then sentence by sentence. Accept, reject, or ignore each suggestion</td>
+      </tr>
+      <tr>
+          <td><code>/prose line-edit next</code>, <code>previous</code></td>
+          <td>Move to the next or previous paragraph</td>
+      </tr>
+      <tr>
+          <td><code>/prose line-edit p&lt;n&gt;</code></td>
+          <td>Go to paragraph n</td>
+      </tr>
+      <tr>
+          <td><code>/prose line-edit p&lt;n&gt; s&lt;n&gt;</code></td>
+          <td>Go to sentence n of paragraph n</td>
+      </tr>
+      <tr>
+          <td><code>/prose line-edit sentences [p&lt;n&gt; ...]</code></td>
+          <td>Judge the sentences of the paragraphs named, or of every paragraph</td>
+      </tr>
+      <tr>
+          <td><code>/prose line-edit print</code></td>
+          <td>Print the content up to the current paragraph, with accepted changes made</td>
+      </tr>
+      <tr>
+          <td><code>/line-edit</code></td>
+          <td>An alias of /prose line-edit</td>
+      </tr>
+      <tr>
+          <td><code>/le</code></td>
+          <td>An alias of /prose line-edit</td>
+      </tr>
+      <tr>
+          <td><code>/&gt;</code></td>
+          <td>An alias of /prose line-edit next</td>
+      </tr>
+      <tr>
+          <td><code>/prose suggest [&lt;content&gt;]</code></td>
+          <td>Suggest numbered edits to the content</td>
+      </tr>
+      <tr>
+          <td><code>/review</code></td>
+          <td>An alias of /prose suggest</td>
+      </tr>
+      <tr>
+          <td><code>/prose accept [&lt;n&gt; ...]</code></td>
+          <td>Show the accepted suggestions&rsquo; result, then write it on your selection. With no numbers, every pending suggestion</td>
+      </tr>
+      <tr>
+          <td><code>/accept</code></td>
+          <td>An alias of /prose accept</td>
+      </tr>
+      <tr>
+          <td><code>/a</code></td>
+          <td>An alias of /prose accept</td>
+      </tr>
+      <tr>
+          <td><code>/prose reject [&lt;n&gt; ...]</code></td>
+          <td>Drop the suggestions. With no numbers, every pending suggestion</td>
+      </tr>
+      <tr>
+          <td><code>/reject</code></td>
+          <td>An alias of /prose reject</td>
+      </tr>
+      <tr>
+          <td><code>/r</code></td>
+          <td>An alias of /prose reject</td>
+      </tr>
+      <tr>
+          <td><code>/prose critique [&lt;content&gt;]</code></td>
+          <td>An overall critical review of the content, as numbered findings</td>
+      </tr>
+  </tbody>
+</table>
+<p>Every review names its criterion in each finding: structure and flow, clarity and concision, tone and voice, or content gaps for a paragraph, and precision, readability, or connection for a sentence.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/prose help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<h2>Email<span class="hx:absolute hx:-mt-20" id="email"></span>
+    <a href="#email" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>These commands fetch IMAP email into the project, send a message, and list the accounts whose credentials are kept in the macOS Keychain.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/email</code></td>
+          <td>An alias of /email fetch</td>
+      </tr>
+      <tr>
+          <td><code>/email fetch</code></td>
+          <td>Fetch every account the project lists</td>
+      </tr>
+      <tr>
+          <td><code>/email fetch &lt;name&gt;</code></td>
+          <td>Fetch the listed account with that name</td>
+      </tr>
+      <tr>
+          <td><code>/email fetch &lt;host&gt;</code></td>
+          <td>Fetch every listed account on that host</td>
+      </tr>
+      <tr>
+          <td><code>/email send &lt;name&gt; &lt;message-file&gt;</code></td>
+          <td>Send the message in the file through the account with that name, after you confirm it. Needs the smtp package</td>
+      </tr>
+      <tr>
+          <td><code>/email list</code></td>
+          <td>List every stored account, without credentials</td>
+      </tr>
+      <tr>
+          <td><code>/email help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+<p>A project lists its accounts in email/slasher-email.toml, in its local directory, an [[account]] table to each. A message file holds headers, then a blank line, then the body. After a fetch, each message it wrote is summarized in a line. After a send, the message sent is summarized. A credential is stored in your own terminal, never through the chat: slasher/system/imap/credential.sh write &lt;host&gt; &lt;login&gt; [&ndash;name &lt;name&gt;]</p>
+<h2>Load<span class="hx:absolute hx:-mt-20" id="load"></span>
+    <a href="#load" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>This command loads the rules now, without waiting for the first prompt.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Command</th>
+          <th>Description</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>/load</code></td>
+          <td>Load the rules now</td>
+      </tr>
+      <tr>
+          <td><code>/load help</code></td>
+          <td>Print this command&rsquo;s help</td>
+      </tr>
+  </tbody>
+</table>
+
+          
+        </div>
+        <div class="hx:mt-16"></div>
+        
+      </main>
+    </article>
+  </div>
+
+      <footer class="hextra-footer hx:bg-gray-100 hx:pb-[env(safe-area-inset-bottom)] hx:dark:bg-neutral-900 hx:print:bg-transparent"><div class="hextra-custom-footer hextra-max-footer-width hx:mx-auto hx:pl-[max(env(safe-area-inset-left),1.5rem)] hx:pr-[max(env(safe-area-inset-right),1.5rem)] hx:text-gray-600 hx:dark:text-gray-400"></div><div
+      class="hextra-max-footer-width hx:mx-auto hx:flex hx:justify-center hx:py-12 hx:pl-[max(env(safe-area-inset-left),1.5rem)] hx:pr-[max(env(safe-area-inset-right),1.5rem)] hx:text-gray-600 hx:dark:text-gray-400 hx:md:justify-start"
+    >
+      <div class="hx:flex hx:w-full hx:flex-col hx:items-center hx:sm:items-start"><div class="hx:mt-6 hx:text-xs">Slasher — Copyright © 2026 Scott Bellware</div></div>
+    </div></footer>
+    
+    <dialog
+    id="hextra-search-dialog"
+    class="hextra-search-dialog"
+    aria-label="Search..."
+  >
+    <div class="hextra-search">
+      <div class="hextra-search-input-wrapper"><svg class="hextra-search-input-icon" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><input
+          class="hextra-search-input"
+          type="search"
+          role="combobox"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Search..."
+          aria-label="Search..."
+          aria-controls="hextra-search-results"
+          aria-expanded="false"
+        /><button
+          type="button"
+          class="hextra-search-input-kbd"
+          data-search-close
+          aria-label="Close"
+        >ESC</button>
+      </div>
+      <div class="hextra-search-results-viewport" data-search-viewport>
+        <div class="hextra-search-results-inner hextra-scrollbar" data-search-inner>
+          <ul
+            id="hextra-search-results"
+            class="hextra-search-results"
+            role="listbox"
+            aria-label="Search results"
+          ></ul>
+          <div class="hextra-search-empty" data-search-empty hidden>No results found.</div>
+        </div>
+      </div>
+      <div class="hextra-search-status hx:sr-only" aria-live="polite" role="status"></div>
+    </div>
+  </dialog>
+    <script defer src="/js/main.min.f1c694920359e328c628cb95fb86316be3f5ee2257d8c27525f7970e40160581.js" integrity="sha256-8caUkgNZ4yjGKMuV&#43;4Yxa&#43;P17iJX2MJ1JfeXDkAWBYE="></script>
+<script defer src="/js/flexsearch.433e941a8a573ebb9931fc16fc75266ab6b93f569ac2fb4f3dc66882e0416f4c.js" integrity="sha256-Qz6UGopXPruZMfwW/HUmara5P1aawvtPPcZoguBBb0w=" crossorigin="anonymous"></script><script defer src="/en.search.min.ad9c0ffcae4fd4c10f70525270b4ada9d4714d05c0a9f6450327dc60a62d0e8b.js" integrity="sha256-rZwP/K5P1MEPcFJScLStqdRxTQXAqfZFAyfcYKYtDos="></script>
+    <script defer src="/en.search-dialog.min.fda123910557b5b3a328696105af51f85abc3cfc6784387c49b11b5b857b256f.js" integrity="sha256-/aEjkQVXtbOjKGlhBa9R&#43;Fq8PPxnhDh8SbEbW4V7JW8="></script>
+  </body>
+</html>
