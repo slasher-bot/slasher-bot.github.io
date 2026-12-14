@@ -29,15 +29,15 @@
   <meta itemprop="name" content="Slasher">
   <meta itemprop="description" content="The engineer decides. The agent generates. The human rules.">
   <meta itemprop="dateModified" content="2026-12-14T13:47:23-08:00">
-  <meta itemprop="wordCount" content="2101">
+  <meta itemprop="wordCount" content="2166">
   <meta itemprop="image" content="https://slasher.bot/images/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://slasher.bot/images/share.png">
   <meta name="twitter:title" content="Slasher">
   <meta name="twitter:description" content="The engineer decides. The agent generates. The human rules.">
 
-    <link rel="preload" href="/css/compiled/main.min.10a3dc416bdd2dc1789ec581f7c13900aaeb9dcc75ea6e430b1c272a13d4f28a.css" as="style" integrity="sha256-EKPcQWvdLcF4nsWB98E5AKrrncx16m5DCxwnKhPU8oo=" />
-    <link href="/css/compiled/main.min.10a3dc416bdd2dc1789ec581f7c13900aaeb9dcc75ea6e430b1c272a13d4f28a.css" rel="stylesheet" integrity="sha256-EKPcQWvdLcF4nsWB98E5AKrrncx16m5DCxwnKhPU8oo=" />
+    <link rel="preload" href="/css/compiled/main.min.4fc4a8a65564ab140b74e9d3c5ce5bcc54edc8ea7707dc7b0a3502a6499f79c0.css" as="style" integrity="sha256-T8SoplVkqxQLdOnTxc5bzFTtyOp3B9x7CjUCpkmfecA=" />
+    <link href="/css/compiled/main.min.4fc4a8a65564ab140b74e9d3c5ce5bcc54edc8ea7707dc7b0a3502a6499f79c0.css" rel="stylesheet" integrity="sha256-T8SoplVkqxQLdOnTxc5bzFTtyOp3B9x7CjUCpkmfecA=" />
 
   
 
@@ -192,7 +192,7 @@
 <div class="hextra-feature-grid hx:grid hx:sm:max-lg:grid-cols-2 hx:max-sm:grid-cols-1 hx:gap-4 hx:w-full not-prose" style="--hextra-feature-grid-cols: 3;">
   <div class="hextra-feature-card not-prose hx:block hx:relative hx:overflow-hidden hx:rounded-3xl hx:border hx:border-gray-200 hx:hover:border-gray-300 hx:dark:border-neutral-800 hx:dark:hover:border-neutral-700 hx:before:pointer-events-none hx:before:absolute hx:before:inset-0 hx:before:bg-glass-gradient">
     <div class="hx:relative hx:w-full hx:p-6">
-      <h3 class="hx:text-2xl hx:font-medium hx:leading-6 hx:mb-2 hx:flex hx:items-center"><span>Human in the loop or autonomous</span></h3>
+      <h3 class="hx:text-2xl hx:font-medium hx:leading-6 hx:mb-2 hx:flex hx:items-center"><span>Human in the loop or unattended</span></h3>
       <p class="hx:text-gray-500 hx:dark:text-gray-400 hx:text-sm hx:leading-6">When a task starts, the engineer chooses how much autonomy the agent has. The agent tells the engineer how confident it is. The engineer chooses how rigorous the process is.</p>
     </div>
   </div>
@@ -228,13 +228,16 @@
   </div>
 </div>
 <div class="content hx:mt-8 hx:w-full">
-<h3>Extras<span class="hx:absolute hx:-mt-20" id="extras"></span>
-    <a href="#extras" class="subheading-anchor" aria-label="Permalink for this section"></a></h3><ul>
-<li><strong>Content:</strong> authoring and editing prose content.</li>
-<li><strong>Email:</strong> the optional <code>imap</code> and <code>smtp</code> packages fetch and send mail, with credentials kept in the macOS Keychain.</li>
-<li><strong>Journaling:</strong> the engineer&rsquo;s own journal, which the agent reads at the start of a session. Private entries are kept outside the project.</li>
-<li><strong>Hugo:</strong> the optional <code>ext/hugo</code> package builds, serves, and publishes a Hugo site with the <code>/hugo</code> command.</li>
-<li>Packages for language, testing, git, and versioning.</li>
+<h3>More<span class="hx:absolute hx:-mt-20" id="more"></span>
+    <a href="#more" class="subheading-anchor" aria-label="Permalink for this section"></a></h3><ul>
+<li><strong>Content:</strong> Authoring and editing prose content</li>
+<li><strong>Email:</strong> The optional <code>imap</code> and <code>smtp</code> packages fetch and send mail, with credentials kept in the macOS Keychain</li>
+<li><strong>Journaling:</strong> The engineer&rsquo;s own journal, which the agent reads at the start of a session. Private entries are kept outside the project.</li>
+<li><strong>Lists:</strong> Entries kept in priority order, each able to name the record that carries its work, with a Completed section for the entries that are finished</li>
+<li><strong>Tests:</strong> The <code>/test</code> command runs the project&rsquo;s tests, compliance routines, and quality checks, and reports on them</li>
+<li><strong>Packaging:</strong> Create and deploy custom packages of custom rules. The <code>/package</code> commands list the installed packages and update them.</li>
+<li><strong>Hugo:</strong> The optional <code>ext/hugo</code> package builds, serves, and publishes a Hugo site with the <code>/hugo</code> command</li>
+<li>Packages for language, testing, git, and versioning</li>
 </ul>
 
 </div>
@@ -255,7 +258,7 @@
 <p><strong>Work.</strong> The agent states its plan, its approach, and its confidence, and stops at decision points for the engineer to decide. <code>/next</code> takes the next step, <code>/%</code> asks for the agent&rsquo;s confidence, and <code>/unattended</code> lets the agent carry on alone.</p>
 <p><strong>Record.</strong> Decisions and moves log themselves as the work goes. The engineer can add decisions, notes, and journal entries with <code>/decision</code>, <code>/note</code>, and <code>/journal</code>. All are committed with the project. Private journal entries can be saved outside the project.</p>
 <p><strong>Catch up.</strong> <code>/current</code> lists the open work, <code>/recent</code> says what was recently done and what&rsquo;s next, and <code>/work-status</code> reports on the work under way.</p>
-<p><strong>Conclude.</strong> <code>/conclude</code> finishes the work in the state the engineer selects. <code>/c</code> commits, and <code>/cp</code> commits and pushes.</p>
+<p><strong>Conclude.</strong> <code>/conclude</code> finishes the work in the state the engineer selects. Branches are merged. <code>/c</code> commits, and <code>/cp</code> commits and pushes.</p>
 <p>See <a
     href="#commands">Commands</a> for the full list.</p>
 
